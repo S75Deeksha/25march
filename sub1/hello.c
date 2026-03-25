@@ -1,0 +1,3 @@
+#inlcude<studio.h>
+int main()
+{}
