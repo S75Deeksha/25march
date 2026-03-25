@@ -1,3 +1,5 @@
-#inlcude<studio.h>
+#include<studio.h>
 int main()
-{}
+{
+	printf("hello world/n")
+}
